@@ -10,3 +10,16 @@
 - Replaced hardcoded findings with current-run metrics; retained historical findings separately. Historical DeBERTa FP16 initialisation produced non-finite predictions; corrected FP32 run succeeded.
 - Recorded available dependency versions; remaining dependencies unpinned pending original environment export.
 - Static syntax and notebook schema validation only; full execution requires preprocessing bundle and CUDA environment.
+
+## Notebooks 01–02 portability update
+- Removed Kaggle boilerplate and absolute paths; cleared outputs.
+- At that intermediate revision, Notebook 01 was inspection-only; superseded by the recovered complete version below.
+- Notebook 02 writes directly to Notebook 03 input directory, removes intermediate backup, retains final backup and checks historical CSV hashes.
+- Tokenizer revisions pinned to baseline model revisions (historical tokenizer identity unverified).
+- Static syntax and schema validation only; no data or training execution.
+
+## Recovered complete Notebook 01
+- Restored original extraction, overlap removal, exports and integrity checks from the complete 37-cell source.
+- Added portable paths, unique XML discovery and fail-fast checks for missing exports and remaining overlap. Figures are written directly to the analysis directory.
+- Preserved nested CSV export structure; Notebook 02 discovers files recursively.
+- Cleared stored outputs and added section headings. Static validation only; original XML files are required for full execution.

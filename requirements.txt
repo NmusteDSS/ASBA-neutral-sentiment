@@ -1,0 +1,16 @@
+# Install PyTorch 2.11.0+cu130 separately using the appropriate CUDA wheel index.
+transformers==5.20.2
+datasets==4.8.5
+tokenizers==0.23.3
+accelerate==1.15.0
+numpy==2.1.3
+pandas==2.3.3
+scikit-learn==1.6.1
+# Versions below were not recorded in the source notebook.
+matplotlib
+seaborn
+sentencepiece
+protobuf
+safetensors
+huggingface-hub
+jupyterlab

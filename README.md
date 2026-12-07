@@ -121,6 +121,32 @@ Historical results, where provided, reflect the original experiments and are not
 
 The code is provided for academic transparency and reproducibility. Ownership of the original dataset and pretrained models remains with their respective rights holders. Their applicable licensing and redistribution conditions must be respected.
 
+# ABSA datasets and generated preprocessing files
+data/raw/
+data/semeval_prepared/
+data/semeval_preprocessing_final/
+data/augmented/
+
+# Experimental artefacts
+outputs/
+predictions/
+embeddings/
+representations/
+checkpoints/
+backups/
+
+# Archives
+*.zip
+*.tar.gz
+*.7z
+
+# Authentication credentials
+kaggle.json
+.kaggle/
+.huggingface/
+.env
+.env.*
+
 ## Reference
 
 Pontiki, M., et al. (2014). SemEval-2014 Task 4: Aspect Based Sentiment Analysis.
